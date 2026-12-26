@@ -3,7 +3,7 @@
 
 package:
   name: r-see
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 53655a8ddd4ab2e485fc046dadd54dfe77ec709bd3e802bb53883434b3877ce7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
